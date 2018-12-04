@@ -1,0 +1,1 @@
+Problem definition:Design a pick and place robot which is user friendly and portable,which is safe to use.The weight should not exceed not more than 2kgs.It should cost around Rs3000 to Rs4000.It should sense and work automatically when the object comes from the conveyer belt.The weight of the objects must be around 5 grams to 10 grams.
